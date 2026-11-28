@@ -5,7 +5,7 @@
 
 // ---- EDIT THESE ----
 const CONFIG = {
-  email: "your-email@example.com",          // <-- put your real email here
+  email: "lar.data01@gmail.com",          // <-- put your real email here
   linkedin: "https://www.linkedin.com/in/", // <-- put your LinkedIn link here
 };
 
