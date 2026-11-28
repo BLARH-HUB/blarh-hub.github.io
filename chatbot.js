@@ -6,7 +6,8 @@
 // ---- EDIT THESE ----
 const CONFIG = {
   email: "lar.data01@gmail.com",          // <-- put your real email here
-  linkedin: "https://www.linkedin.com/in/brenda-larh", // <-- put your LinkedIn link here
+  linkedin: "https://www.linkedin.com/in/brenda-larh",
+  x: "https://x.com/Brenda_LARH",
 };
 
 // Each entry: keywords that trigger it, and the answer.
@@ -56,8 +57,8 @@ const QA = [
   {
     id: "contact",
     label: "How do I contact Brenda?",
-    keys: ["contact", "email", "reach", "phone", "call", "linkedin", "message", "talk", "connect"],
-    answer: () => `You can email Brenda at ${CONFIG.email}, use the booking form on this page, or connect on LinkedIn: ${CONFIG.linkedin}`
+    keys: ["contact", "email", "reach", "phone", "call", "linkedin", "twitter", "x", "follow", "social", "message", "talk", "connect"],
+    answer: () => `You can email Brenda at ${CONFIG.email}, use the booking form on this page, connect on LinkedIn: ${CONFIG.linkedin}, or follow on X: ${CONFIG.x}`
   },
   {
     id: "projects",
