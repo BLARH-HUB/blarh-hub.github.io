@@ -172,7 +172,7 @@ $("chat-form").onsubmit = e => {
 };
 
 // ---- Page bits that use CONFIG ----
-document.querySelectorAll(".email-link").forEach(a => { a.href = "mailto:" + CONFIG.email; a.textContent = CONFIG.email; });
+document.querySelectorAll(".email-link").forEach(a => { a.href = "mailto:" + CONFIG.email; if (a.textContent.trim() === "Email me") a.textContent = CONFIG.email; });
 const li = $("linkedin-link"); if (li) li.href = CONFIG.linkedin;
 $("year").textContent = new Date().getFullYear();
 

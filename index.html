@@ -4,20 +4,26 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Brenda Chepngeno | Data Science & Analytics | LARH Data Hub</title>
-  <meta name="description" content="Brenda Chepngeno: data science and analytics, data engineering, BI and data governance. Founder of LARH Data Hub, offering data ecosystem training and workshops.">
+  <meta name="description" content="Brenda Chepngeno: data analytics, data engineering, BI and data governance. Founder of LARH Data Hub, offering data ecosystem training and workshops.">
   <meta property="og:title" content="Brenda Chepngeno | LARH Data Hub">
-  <meta property="og:description" content="Data science and analytics. Data ecosystem training and workshops.">
+  <meta property="og:description" content="Data analytics, engineering, BI and governance. Data ecosystem training and workshops.">
+  <meta property="og:image" content="https://blarh-hub.github.io/photo.jpg">
+  <meta name="theme-color" content="#070b16">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="bg-glow g1" aria-hidden="true"></div>
+<div class="bg-glow g2" aria-hidden="true"></div>
 
 <header class="nav">
   <div class="wrap nav-inner">
-    <a href="#top" class="logo">Brenda<span>.</span></a>
+    <a href="#top" class="logo"><span class="bracket">&lt;</span>Brenda<span class="dot">.</span>data<span class="bracket">/&gt;</span></a>
     <nav>
       <a href="#about">About</a>
+      <a href="#stack">Stack</a>
       <a href="#services">LARH Data Hub</a>
       <a href="#projects">Projects</a>
       <a href="#book" class="btn btn-small">Book me</a>
@@ -30,92 +36,132 @@
   <!-- HERO -->
   <section class="hero">
     <div class="wrap hero-inner">
-      <div class="hero-text">
-        <p class="eyebrow">Data Science & Analytics · Founder, LARH Data Hub</p>
-        <h1>Hi, I'm Brenda Chepngeno.<br><span>I turn data into decisions.</span></h1>
-        <p class="lead">I work across data analytics, data engineering, business intelligence and data governance, and I teach the data ecosystem through LARH Data Hub.</p>
+      <div class="hero-text reveal">
+        <p class="status"><span class="pulse"></span> Open to data roles &amp; training bookings</p>
+        <h1>Brenda Chepngeno</h1>
+        <p class="role mono">&gt; <span id="typed">Data Analyst</span><span class="caret">_</span></p>
+        <p class="lead">I turn raw data into decisions, and I teach organisations how the data ecosystem fits together through <strong>LARH Data Hub</strong>.</p>
         <div class="cta">
           <a href="#book" class="btn">Book a training or workshop</a>
-          <a href="cv.pdf" class="btn btn-ghost" download>Download my CV</a>
+          <a href="cv.pdf" class="btn btn-ghost" download>Download CV ↓</a>
         </div>
-        <p class="hint">Questions? Ask my chatbot, bottom right.</p>
+        <ul class="socials">
+          <li><a href="https://www.linkedin.com/in/brenda-larh" aria-label="LinkedIn">LinkedIn</a></li>
+          <li><a href="https://x.com/Brenda_LARH" aria-label="X">X</a></li>
+          <li><a href="https://github.com/blarh-hub" aria-label="GitHub">GitHub</a></li>
+          <li><a class="email-link" href="#">Email</a></li>
+        </ul>
       </div>
-      <div class="hero-photo">
-        <!-- Replace photo.jpg with your own photo (square works best) -->
-        <img src="photo.jpg" alt="Brenda Chepngeno" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-fallback',textContent:'BC'}))">
+      <div class="hero-visual reveal">
+        <div class="photo-ring">
+          <img src="photo.jpg" alt="Brenda Chepngeno" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-fallback',textContent:'BC'}))">
+        </div>
+        <div class="code-card">
+          <div class="code-head"><span></span><span></span><span></span><em>insights.sql</em></div>
+<pre><code><span class="k">SELECT</span> skill, impact
+<span class="k">FROM</span>   brenda.toolkit
+<span class="k">WHERE</span>  goal = <span class="s">'better decisions'</span>
+<span class="k">ORDER BY</span> impact <span class="k">DESC</span>;</code></pre>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="stats reveal">
+        <div><strong>4</strong><span>data domains: analytics, engineering, BI, governance</span></div>
+        <div><strong>6+</strong><span>core tools: Python, SQL, R, Excel, Power BI, Tableau</span></div>
+        <div><strong>DTB</strong><span>job shadowing at a leading Kenyan bank's head office</span></div>
+        <div><strong>24/7</strong><span>chatbot assistant to answer your questions</span></div>
       </div>
     </div>
   </section>
 
   <!-- ABOUT -->
   <section id="about" class="section">
-    <div class="wrap two-col">
-      <div>
-        <h2>About me</h2>
-        <p>I'm a final-year BSc Data Science and Analytics student. I use Excel, SQL, Python, R, Power BI and Tableau to clean, analyse and visualise data so people can act on it.</p>
-        <p>During job shadowing at <strong>Diamond Trust Bank's head office</strong>, I saw how a bank runs data engineering, data science, BI, data architecture, cloud and data governance day to day. I left with a letter of recommendation.</p>
-        <p>I'm open to <strong>entry-level roles</strong> in data analytics, data engineering, data science, business intelligence and data governance.</p>
-      </div>
-      <div class="card">
-        <h3>Experience</h3>
-        <div class="timeline">
-          <div class="t-item">
-            <p class="t-date">2026 – present</p>
-            <p class="t-title">Founder, LARH Data Hub</p>
-            <p>Data ecosystem training, workshops and consulting.</p>
-          </div>
-          <div class="t-item">
-            <p class="t-date">August 2026</p>
-            <p class="t-title">Job Shadowing, Diamond Trust Bank (Head Office)</p>
-            <p>Data engineering, data science, BI, data and IT governance, cloud and IT infrastructure.</p>
-          </div>
-          <div class="t-item">
-            <p class="t-date">Ongoing</p>
-            <p class="t-title">BSc Data Science and Analytics</p>
-            <p>Final year.</p>
+    <div class="wrap">
+      <p class="label mono">01 / about</p>
+      <div class="two-col">
+        <div class="reveal">
+          <h2>From raw data to <span class="grad">real decisions</span></h2>
+          <p>I'm completing a BSc in Data Science and Analytics. I use Excel, SQL, Python, R, Power BI and Tableau to clean, analyse and visualise data so people can act on it.</p>
+          <p>During job shadowing at <strong>Diamond Trust Bank's head office</strong>, I saw how a bank runs data engineering, data science, BI, data architecture, cloud and data governance day to day, and left with a letter of recommendation.</p>
+          <p>I'm open to <strong>entry-level roles</strong> in data analytics, data engineering, data science, business intelligence and data governance.</p>
+        </div>
+        <div class="card reveal">
+          <p class="card-title mono">// experience</p>
+          <div class="timeline">
+            <div class="t-item">
+              <p class="t-date mono">2026 → present</p>
+              <p class="t-title">Founder, LARH Data Hub</p>
+              <p>Data ecosystem training, workshops and consulting.</p>
+            </div>
+            <div class="t-item">
+              <p class="t-date mono">Aug 2026</p>
+              <p class="t-title">Job Shadowing, Diamond Trust Bank (Head Office)</p>
+              <p>Data engineering, data science, BI, data &amp; IT governance, cloud and infrastructure.</p>
+            </div>
+            <div class="t-item">
+              <p class="t-date mono">2027</p>
+              <p class="t-title">BSc Data Science and Analytics</p>
+              <p>Expected completion.</p>
+            </div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SKILLS -->
-  <section class="section alt">
+  <!-- STACK -->
+  <section id="stack" class="section">
     <div class="wrap">
-      <h2>Tools I use</h2>
-      <ul class="chips">
-        <li>Python</li><li>R</li><li>SQL</li><li>Excel</li><li>Power BI</li><li>Tableau</li>
-        <li>Data engineering</li><li>Data governance</li><li>Data architecture</li><li>Business intelligence</li>
-        <li>HTML / CSS / JavaScript</li><li>GitHub</li>
-      </ul>
+      <p class="label mono">02 / stack</p>
+      <h2 class="reveal">Tools and domains</h2>
+      <div class="stack-grid reveal">
+        <div class="stack-col">
+          <h3 class="mono">analyse &amp; visualise</h3>
+          <ul class="chips"><li>Excel</li><li>Power BI</li><li>Tableau</li></ul>
+        </div>
+        <div class="stack-col">
+          <h3 class="mono">code &amp; query</h3>
+          <ul class="chips"><li>Python</li><li>SQL</li><li>R</li></ul>
+        </div>
+        <div class="stack-col">
+          <h3 class="mono">data concepts</h3>
+          <ul class="chips"><li>Data engineering</li><li>Data governance</li><li>Data architecture</li><li>Business intelligence</li></ul>
+        </div>
+        <div class="stack-col">
+          <h3 class="mono">web &amp; tooling</h3>
+          <ul class="chips"><li>HTML / CSS / JS</li><li>GitHub</li><li>GitHub Pages</li></ul>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- SERVICES -->
   <section id="services" class="section">
     <div class="wrap">
-      <p class="eyebrow">LARH Data Hub</p>
-      <h2>Training and workshops on the data ecosystem</h2>
-      <p class="section-lead">For students, professionals, companies and public institutions that want to understand and use data better.</p>
+      <p class="label mono">03 / LARH Data Hub</p>
+      <h2 class="reveal">Training and workshops on the <span class="grad">data ecosystem</span></h2>
+      <p class="section-lead reveal">For students, professionals, companies and public institutions that want to understand and use data better.</p>
       <div class="grid">
-        <div class="card service">
-          <div class="icon">📊</div>
-          <h3>Data analytics and BI training</h3>
+        <div class="card service reveal">
+          <div class="icon">▤</div>
+          <h3>Data analytics &amp; BI training</h3>
           <p>Hands-on Excel, SQL, Power BI and Tableau sessions, from raw data to dashboards.</p>
         </div>
-        <div class="card service">
-          <div class="icon">🏗️</div>
+        <div class="card service reveal">
+          <div class="icon">⧉</div>
           <h3>Data ecosystem workshops</h3>
           <p>How data engineering, data science, BI, cloud and governance fit together in a real organisation.</p>
         </div>
-        <div class="card service">
-          <div class="icon">🛡️</div>
+        <div class="card service reveal">
+          <div class="icon">⛨</div>
           <h3>Data governance awareness</h3>
           <p>Data quality, privacy and good data practice for teams and institutions.</p>
         </div>
-        <div class="card service">
-          <div class="icon">🎓</div>
-          <h3>Career guidance for students</h3>
+        <div class="card service reveal">
+          <div class="icon">◎</div>
+          <h3>Career guidance</h3>
           <p>Which data career fits you, what to learn first, and how to build a portfolio.</p>
         </div>
       </div>
@@ -123,18 +169,22 @@
   </section>
 
   <!-- PROJECTS -->
-  <section id="projects" class="section alt">
+  <section id="projects" class="section">
     <div class="wrap">
-      <h2>Projects</h2>
+      <p class="label mono">04 / projects</p>
+      <h2 class="reveal">Things I've built</h2>
       <div class="grid grid-2">
-        <div class="card">
-          <h3>This website and chatbot</h3>
-          <p>A portfolio site on GitHub Pages with a JavaScript chatbot that answers questions about my skills and services. No server, no cost.</p>
-          <a href="https://github.com/blarh-hub/blarh-hub.github.io" class="link">View the code →</a>
+        <div class="card project reveal">
+          <p class="tagline mono">HTML · CSS · JavaScript · GitHub Pages</p>
+          <h3>This website + chatbot</h3>
+          <p>A portfolio site with a JavaScript chatbot that answers questions about my skills and services. No server, no cost.</p>
+          <a href="https://github.com/blarh-hub/blarh-hub.github.io" class="link mono">view code →</a>
         </div>
-        <div class="card">
-          <h3>Travel boutique website <span class="tag">In progress</span></h3>
+        <div class="card project reveal">
+          <p class="tagline mono">Web · in progress</p>
+          <h3>Travel boutique website</h3>
           <p>A website for a travel boutique company that shows its travel packages and services.</p>
+          <span class="link mono muted">coming soon</span>
         </div>
       </div>
     </div>
@@ -142,52 +192,56 @@
 
   <!-- BOOK -->
   <section id="book" class="section">
-    <div class="wrap two-col">
-      <div>
-        <h2>Book a session or get in touch</h2>
-        <p>Tell me what you need: a training, a workshop for your team or institution, or a job opportunity. I'll get back to you.</p>
-        <ul class="contact-list">
-          <li>✉️ <a class="email-link" href="#">Email me</a></li>
-          <li>💼 <a href="#" id="linkedin-link">LinkedIn</a></li>
-          <li>𝕏 <a href="https://x.com/Brenda_LARH">@Brenda_LARH</a></li>
-          <li>💻 <a href="https://github.com/blarh-hub">GitHub</a></li>
-        </ul>
+    <div class="wrap">
+      <p class="label mono">05 / contact</p>
+      <div class="two-col">
+        <div class="reveal">
+          <h2>Let's work <span class="grad">together</span></h2>
+          <p>Tell me what you need: a training, a workshop for your team or institution, or a job opportunity. I'll get back to you.</p>
+          <ul class="contact-list mono">
+            <li><span>email</span><a class="email-link" href="#">Email me</a></li>
+            <li><span>linkedin</span><a href="https://www.linkedin.com/in/brenda-larh">in/brenda-larh</a></li>
+            <li><span>x</span><a href="https://x.com/Brenda_LARH">@Brenda_LARH</a></li>
+            <li><span>github</span><a href="https://github.com/blarh-hub">blarh-hub</a></li>
+          </ul>
+        </div>
+        <form id="book-form" class="card form reveal">
+          <label>Your name<input name="name" required></label>
+          <label>Organisation (optional)<input name="org"></label>
+          <label>I'm interested in
+            <select name="topic">
+              <option>Data analytics and BI training</option>
+              <option>Data ecosystem workshop</option>
+              <option>Data governance awareness</option>
+              <option>Career guidance</option>
+              <option>A job opportunity</option>
+              <option>Something else</option>
+            </select>
+          </label>
+          <label>Message<textarea name="message" rows="4" required></textarea></label>
+          <button class="btn" type="submit">Send request →</button>
+          <p class="form-note">Opens your email app with the details filled in.</p>
+        </form>
       </div>
-      <form id="book-form" class="card form">
-        <label>Your name<input name="name" required></label>
-        <label>Organisation (optional)<input name="org"></label>
-        <label>I'm interested in
-          <select name="topic">
-            <option>Data analytics and BI training</option>
-            <option>Data ecosystem workshop</option>
-            <option>Data governance awareness</option>
-            <option>Career guidance</option>
-            <option>A job opportunity</option>
-            <option>Something else</option>
-          </select>
-        </label>
-        <label>Message<textarea name="message" rows="4" required></textarea></label>
-        <button class="btn" type="submit">Send request</button>
-        <p class="form-note">This opens your email app with the details filled in.</p>
-      </form>
     </div>
   </section>
 
 </main>
 
 <footer class="footer">
-  <div class="wrap">
-    <p>© <span id="year"></span> Brenda Chepngeno · LARH Data Hub</p>
+  <div class="wrap footer-inner">
+    <p class="mono">© <span id="year"></span> Brenda Chepngeno · LARH Data Hub</p>
+    <p class="mono muted">built with HTML, CSS &amp; JS · hosted on GitHub Pages</p>
   </div>
 </footer>
 
 <!-- CHATBOT -->
-<button id="chat-toggle" aria-label="Chat with Brenda's assistant">💬</button>
+<button id="chat-toggle" aria-label="Chat with Brenda's assistant"><span>💬</span></button>
 <div id="chat" class="chat hidden" role="dialog" aria-label="Chat">
   <div class="chat-head">
     <div>
       <strong>Ask about Brenda</strong>
-      <small>Automated assistant</small>
+      <small class="mono"><span class="pulse"></span> automated assistant</small>
     </div>
     <button id="chat-close" aria-label="Close chat">✕</button>
   </div>
@@ -200,5 +254,6 @@
 </div>
 
 <script src="chatbot.js"></script>
+<script src="effects.js"></script>
 </body>
 </html>
