@@ -6,7 +6,7 @@
 // ---- EDIT THESE ----
 const CONFIG = {
   email: "lar.data01@gmail.com",          // <-- put your real email here
-  linkedin: "https://www.linkedin.com/in/", // <-- put your LinkedIn link here
+  linkedin: "https://www.linkedin.com/in/brenda-c-99aa06452", // <-- put your LinkedIn link here
 };
 
 // Each entry: keywords that trigger it, and the answer.
